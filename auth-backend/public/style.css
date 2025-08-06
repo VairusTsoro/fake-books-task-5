@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #222;
+    min-height: 100vh;
+}
+
+.toolbar {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background: #fff;
+    border-bottom: 1px solid #e0e6ed;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+.input_box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.input_box label {
+    font-size: 0.95rem;
+    color: #222;
+    margin-bottom: 0.1rem;
+}
+
+input[type="number"], input[type="range"], select {
+    padding: 0.4rem 0.7rem;
+    border: 1px solid #b3c6e0;
+    border-radius: 4px;
+    background: #f9fbff;
+    color: #222;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+input[type="number"]:focus, input[type="range"]:focus, select:focus {
+    border-color: #3578e5;
+    outline: none;
+}
+
+input[type="range"] {
+    accent-color: #3578e5;
+    width: 120px;
+}
+
+#rating-value {
+    margin-left: 0.5rem;
+    font-weight: bold;
+    color: #3578e5;
+}
+
+button#apply-filters {
+    padding: 0.5rem 1.2rem;
+    background: #3578e5;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-left: 1rem;
+}
+
+button#apply-filters:hover {
+    background: #285bb5;
+}
+
+.table-container {
+    width: 95%;
+    margin: 2rem auto;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table-container th, .table-container td {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid #e0e6ed;
+}
+
+.table-container th {
+    background: #f5f8ff;
+    color: #3578e5;
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.table-container tr:last-child td {
+    border-bottom: none;
+}
+
+.book-cover {
+    width: 100px;
+    height: auto;
+    border-radius: 4px;
+    margin-right: 1rem;
+}
+
+li {
+    list-style: none;
+    margin: 0.5rem 0;
+    font-size: 0.5em;
+}
+
+/* @media (max-width: 900px) {
+    .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+    .table-container {
+        width: 100%;
+        font-size: 0.95rem;
+    }
+} */
